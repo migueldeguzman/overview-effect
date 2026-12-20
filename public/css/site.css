@@ -42,14 +42,20 @@ main, header, footer.end { position: relative; z-index: 1; }
 
 .hero {
   min-height: 100svh;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 26vh 6vw 0;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  padding: 8vh 6vw 0;
-  max-width: 980px;
-  margin: 0 auto;
-  overflow: hidden;
 }
 
 .kicker {
@@ -96,14 +102,14 @@ main, header, footer.end { position: relative; z-index: 1; }
 
 .horizon {
   position: absolute;
-  left: -30vw;
-  right: -30vw;
-  bottom: -60vw;
-  height: 80vw;
+  left: -150vw;
+  right: -150vw;
+  bottom: -115vw;
+  height: 130vw;
   border-radius: 50%;
-  background: radial-gradient(ellipse at 50% 0%, rgba(232, 178, 106, 0.28), rgba(232, 178, 106, 0.05) 55%, transparent 70%);
-  border-top: 1px solid rgba(232, 178, 106, 0.55);
-  box-shadow: 0 -2px 60px rgba(232, 178, 106, 0.25);
+  background: radial-gradient(ellipse at 50% 0%, rgba(232, 178, 106, 0.26), rgba(232, 178, 106, 0.05) 55%, transparent 70%);
+  border-top: 1px solid rgba(232, 178, 106, 0.5);
+  box-shadow: 0 -2px 60px rgba(232, 178, 106, 0.22);
 }
 
 main { max-width: 640px; margin: 0 auto; padding: 0 6vw; }
