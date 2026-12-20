@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://overview-effect.migueldeguzmandev.workers.dev/sitemap.xml
+Sitemap: https://migueldeguzman.github.io/overview-effect/sitemap.xml
