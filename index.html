@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Overview Effect | What seeing Earth whole does to a person</title>
+  <meta name="description" content="Astronauts keep reporting the same change: see the whole Earth at once and you are not the same person afterwards. The story of the overview effect, in their own words.">
+  <link rel="canonical" href="https://overview-effect.pages.dev/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2305070d'/%3E%3Cpath d='M-8 34 A 24 24 0 0 1 40 34' fill='none' stroke='%23e8b26a' stroke-width='2'/%3E%3Ccircle cx='16' cy='7' r='1.4' fill='%23f2ede4'/%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Overview Effect">
+  <meta property="og:description" content="See the whole Earth at once, and you are not the same person afterwards.">
+  <meta property="og:url" content="https://overview-effect.pages.dev/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="hero">
+    <p class="kicker">The finding nobody predicted</p>
+    <h1>The Overview<br>Effect</h1>
+    <p class="lead">Astronauts keep reporting the same thing: see the whole Earth at once, and you are not the same person afterwards.</p>
+    <p class="cue">Scroll</p>
+    <div class="horizon" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section class="reveal">
+      <h2>What it is</h2>
+      <p>In 1987 Frank White, who had spent years studying pilots and astronauts, gave the feeling a name. He described a shift in awareness that strikes when you see Earth whole: borders vanish, the atmosphere looks paper-thin, and everything down there starts to feel like one system you belong to.</p>
+      <p>It is not poetry. Apollo crews, and nearly every crew since, have reported it in almost the same words.</p>
+    </section>
+
+    <section class="reveal">
+      <h2>In their own words</h2>
+      <blockquote>
+        <p>“It was an overwhelming sensation of oneness, a profound interconnection of all things.”</p>
+        <footer>Edgar Mitchell<span>Apollo 14, 1971</span></footer>
+      </blockquote>
+      <blockquote>
+        <p>“We came all this way to explore the Moon, and the most important thing is that we discovered the Earth.”</p>
+        <footer>Bill Anders<span>Apollo 8, 1968</span></footer>
+      </blockquote>
+      <blockquote>
+        <p>“We’re all in the same boat, a small, fragile craft that we call Earth.”</p>
+        <footer>Rusty Schweickart<span>Apollo 9, 1969</span></footer>
+      </blockquote>
+    </section>
+
+    <section class="reveal">
+      <h2>The sky is thinner than it feels</h2>
+      <svg viewBox="0 0 600 270" role="img" aria-label="Diagram: Earth's curve with its atmosphere drawn as a thin glowing band. The planet's radius is 6,371 km; the band is 100 km, about sixty-four times thinner.">
+        <defs>
+          <linearGradient id="air" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#e8b26a" stop-opacity="0"/>
+            <stop offset="1" stop-color="#e8b26a" stop-opacity="0.55"/>
+          </linearGradient>
+        </defs>
+        <path d="M -100 169 A 1390 1390 0 0 1 700 169 L 700 242 A 1320 1320 0 0 0 -100 242 Z" fill="url(#air)"/>
+        <path d="M -100 242 A 1320 1320 0 0 1 700 242 L 700 270 L -100 270 Z" fill="#f2ede4" fill-opacity="0.05"/>
+        <path d="M -100 242 A 1320 1320 0 0 1 700 242" fill="none" stroke="#e8b26a" stroke-width="1.5"/>
+        <path d="M -100 169 A 1390 1390 0 0 1 700 169" fill="none" stroke="#e8b26a" stroke-opacity="0.4" stroke-dasharray="3 5"/>
+        <line x1="300" y1="110" x2="300" y2="242" stroke="#9aa3b2" stroke-width="1" stroke-dasharray="2 4"/>
+        <text x="312" y="150" fill="#9aa3b2" font-size="13">6,371 km</text>
+        <text x="312" y="104" fill="#e8b26a" font-size="13">100 km</text>
+        <text x="24" y="72" fill="#9aa3b2" font-size="11">the band is drawn wide on purpose, so you can see it</text>
+      </svg>
+      <p>Earth is 6,371 km from surface to centre. The edge of space is usually drawn 100 km up, at the Kármán line. The planet's radius is about sixty-four times the thickness of everything we call sky.</p>
+      <p>Half the mass of the air sits below 5.5 km. Weather, forests, cities and every storm you have ever seen live inside that band.</p>
+    </section>
+
+    <section class="reveal">
+      <h2>You do not need a rocket</h2>
+      <p>Every crew that has felt it went back to ordinary life still carrying the picture of the whole thing. The feeling is not locked in orbit. A weather satellite photo, a clear night sky, the Earthrise held in mind: keep the whole picture a second longer than usual, and the shift starts at home.</p>
+    </section>
+  </main>
+
+  <footer class="end">
+    <p>The Overview Effect, built by Miguel de Guzman.</p>
+    <p>No cookies, no tracking, just the view.</p>
+    <p class="source">The name comes from Frank White's book <em>The Overview Effect</em> (1987).</p>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>

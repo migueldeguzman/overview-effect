@@ -1,0 +1,12 @@
+{
+  "name": "overview-effect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Overview Effect - a one-page site about what seeing Earth from space does to a person.",
+  "scripts": {
+    "test": "node scripts/check-site.mjs",
+    "build": "node scripts/check-site.mjs",
+    "dev": "node scripts/serve.mjs 8787",
+    "deploy": "npx -y wrangler@latest pages deploy . --project-name overview-effect"
+  }
+}
