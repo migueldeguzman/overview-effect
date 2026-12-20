@@ -7,6 +7,6 @@
     "test": "node scripts/check-site.mjs",
     "build": "node scripts/check-site.mjs",
     "dev": "node scripts/serve.mjs 8787",
-    "deploy": "npx -y wrangler@latest pages deploy public --project-name overview-effect"
+    "deploy": "npx -y wrangler@latest deploy"
   }
 }
