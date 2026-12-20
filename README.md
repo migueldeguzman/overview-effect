@@ -7,4 +7,4 @@ Static HTML, CSS and vanilla JS in `public/`. No build step.
 
 - `npm test` runs the site checks.
 - `npm run dev` serves the site locally.
-- `npm run deploy` publishes to Cloudflare Pages (project `overview-effect`).
+- `npm run deploy` publishes to Cloudflare (assets Worker `overview-effect`, config in `wrangler.jsonc`).
